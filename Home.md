@@ -1,6 +1,6 @@
 # Game programming - IIO50200
 
-This is the wiki landing page for the Game Programming module.
+See the full course description [here](course-description).
 
 ## Assignments
 
