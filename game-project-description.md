@@ -1,6 +1,6 @@
-Game project instructions
+# Game project instructions
 
-1. Create/build/form your game development team
+## 1. Create/build/form your game development team
 
 The first task in order to establish a performing team is to get to know each other. For that, do the first two assignments.
 
@@ -18,7 +18,7 @@ The third assignment is to describe yourself so that others get an idea about yo
 
 More instructions can be found from http://gamecareerguide.com/ and http://creativeskillset.org/creative_industries/games.
 
-2. Create documents
+## 2. Create documents
 
 In this Game programming project course, you will create the following documents:
 
@@ -42,15 +42,15 @@ Presentation (see below; utilize your game project website)
 Final report (lessons learned; post-mortem): what did you learn, what went wrong, what went right => best practices; self-evaluation (process, outcomes); improvement suggestions (for yourselves and for this course); self-evaluation (grade for the project group and, if you want to emphasize the effort of someone or for some other reason to divide the grade, personal grade suggestions; and continuation plan: what shall you do next (new platforms, levels etc.)
 If you want, you can create just one document containing both the project plan and game design. I strongly recommend using wiki (Github) for your game development. You can choose the tools you need in your game development project (e.g. Bugzilla, Testlink etc.) helping  to keep your game project related information up-to-date.
 
-3. Production: create your game (prototype)
+## 3. Production: create your game (prototype)
 
 You should be aware that normally developing a full-featured game takes time (sometimes several years). In this course, you have only a couple of months to finish your first game. Therefore, try to build a prototype containing only the core features (so called minimum viable product, MVP) first. It is a good practice to illustrate your idea (e.g. by creating UI mock-ups) and get feedback from your friends and actually from anybody who is willing to offer their time to evaluate your game idea.
 
-4. Check that you have done everything
+## 4. Check that you have done everything
 
 You can and should use checklists provided by H. M. Chandler in the Game production handbook.
 
-5. Final presentation
+## 5. Final presentation
 
 Prepare a presentation which includes:
 
@@ -64,6 +64,6 @@ Prepare a presentation which includes:
 • “Competitors” page, with an explanation as to why your team and your concept are better
 • Conceptual images
 
-6. Course evaluation
+## 6. Course evaluation
 
 In the Asio system, there is now a possibility to give feedback about the Game Development Project course. Please give the feedback before the course ends (April 30, 2015 at 23.59).
