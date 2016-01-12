@@ -8,3 +8,7 @@ See the full course description [here](course-description).
 - [Assignment 1](assignment-1)
 - Assignment 2
 - Assignment 3
+
+## Game Project
+
+- [Full descripion](game-project-description)
