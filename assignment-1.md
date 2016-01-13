@@ -22,7 +22,7 @@ Choose either your own game or one from the earlier step. Afterwards, answer to 
 
 4) What kind of players it lures? [Use Bartles player types](http://en.wikipedia.org/wiki/Bartle_Test): achievers, explorers, socializers, and killers. What motivates you and them? For a more deeper analysis, you can use Big Five factors of personality domains a.k.a. O.C.E.A.N or preferably [a game-oriented version by Jason Vanderberghe](http://www.gamasutra.com/view/news/200142/Mapping_the_lessons_of_psychology_to_game_design.php). If you want to get feedback about yourself, use International Personality Item Pool.
 
-5) How does the game make you engaged and how can see the progression?
+5) How does the game make you engaged and how can you see the progression?
 
 6) What makes playing the game fun? 
 
