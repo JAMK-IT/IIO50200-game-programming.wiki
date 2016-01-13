@@ -12,4 +12,8 @@ See the full course description [here](course-description).
 
 ## Game Project
 
-- [Full descripion](game-project-description)
+- [Full descripion](game-project-description) (this will be updated!)
+
+## Slack Channel
+
+- [How to Slack?](how-to-slack)
