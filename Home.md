@@ -16,4 +16,4 @@ See the full course description [here](course-description).
 
 ## Slack Channel
 
-- [How to Slack?](how-to-slack)
+- [Our Slack team](how-to-slack)
