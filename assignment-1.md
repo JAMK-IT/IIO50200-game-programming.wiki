@@ -1,6 +1,6 @@
 # Assignment 1 (game design)
 
-Write down your answers with a text editor of your choice and return the file to [Optima](https://optima.jamk.fi) (Return folders -> Game design assignments).
+Write down your answers with a text editor of your choice and return the file to [Optima](https://optima.jamk.fi) (Return folders -> Personal Assignments).
 
 ## A. Choose a game
 
