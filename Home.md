@@ -5,6 +5,7 @@ See the full course description [here](course-description).
 ## Assignments
 
 - [Learning report](http://homes.jamk.fi/~huojo/opetus/IIO50Z/LearningReport.pdf)
+ - [First entry assignment](first-entry-assignment)
 - [Assignment 1](assignment-1)
 - Assignment 2
 - Assignment 3
