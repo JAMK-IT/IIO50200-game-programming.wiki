@@ -8,3 +8,5 @@ Our slack organization: jamk-gamedev.slack.com
 
 - Go to https://jamk-gamedev.slack.com and register your account
 - When you're inside join the #gameprogramming2016 channel from the channel list
+
+It might be that I have to invite you all per person though...
