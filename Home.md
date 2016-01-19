@@ -4,6 +4,8 @@ See the full course description [here](course-description).
 
 ## Basics of Game Programming
 
+For those who are only attending this part of the module, [see this](only-basics-of-game-programming)
+
 ### Assignments
 
 - [Learning report](http://homes.jamk.fi/~huojo/opetus/IIO50Z/LearningReport.pdf)
