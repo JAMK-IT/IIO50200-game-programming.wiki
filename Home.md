@@ -2,7 +2,9 @@
 
 See the full course description [here](course-description).
 
-## Assignments
+## Basics of Game Programming
+
+### Assignments
 
 - [Learning report](http://homes.jamk.fi/~huojo/opetus/IIO50Z/LearningReport.pdf)
  - [First entry assignment](first-entry-assignment)
