@@ -11,7 +11,7 @@ For those who are only attending this part of the module, [see this](only-basics
 - [Learning report](http://homes.jamk.fi/~huojo/opetus/IIO50Z/LearningReport.pdf)
  - [First entry assignment](first-entry-assignment)
 - [Assignment 1](assignment-1)
-- Assignment 2
+- [Assignment 2](assignment-2)
 - [Assignment 3](assignment-3)
 
 ## Game Project
