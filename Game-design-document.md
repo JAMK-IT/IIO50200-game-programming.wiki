@@ -18,6 +18,8 @@ And later on you will update your GDD with more detail:
 - Art
 - Sound effects, music
 - Controls
+- Technical analysis
+- Market analysis
 
 There are few ways to do your GDD so I would suggest you to do some research. Here are few links:
 
