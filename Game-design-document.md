@@ -10,7 +10,7 @@ In early stages of your GDD you should have at least these topics:
 - Concept art
 - Platform(s)
 
-And later on you will update your GDD with more detail:
+And later on you will update your GDD with more detail, for example:
 - Story
 - Characters
 - Level design
