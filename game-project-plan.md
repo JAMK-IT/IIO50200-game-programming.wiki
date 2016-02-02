@@ -1,4 +1,7 @@
-Game project plan:
+# Game project plan
+
+Write a game project plan for your project. It should include at least:
+
 - Name of your project
  - Objectives for the project
  - Contact information list; roles in this project (see list above)
