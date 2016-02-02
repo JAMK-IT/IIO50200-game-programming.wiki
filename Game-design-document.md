@@ -2,8 +2,7 @@
 
 Game design document is the most important document you have. It should be updated frequently. If a publisher would be interested in your game they would absolutely ask for your GDD. This is a big document, in the end we expect something between 10-40 pages depending on your game.
 
-In GDD you should have at least these topics:
-
+In early stages of your GDD you should have at least these topics:
 - Introduction
 - Description
 - Key features
@@ -11,9 +10,14 @@ In GDD you should have at least these topics:
 - Concept art
 - Platform(s)
 
-Other topics might be:
-- Market analysis
-- Technical analysis
+And later on you will update your GDD with more detail:
+- Story
+- Characters
+- Level design
+- Gameplay
+- Art
+- Sound effects, music
+- Controls
 
 There are few ways to do your GDD so I would suggest you to do some research. Here are few links:
 
