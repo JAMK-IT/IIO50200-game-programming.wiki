@@ -26,6 +26,7 @@
 **Scripting**  
 [FixedUpdate](http://docs.unity3d.com/ScriptReference/MonoBehaviour.FixedUpdate.html)  
 [Time.deltaTime](http://docs.unity3d.com/ScriptReference/Time-deltaTime.html)  
+[Normalize Vector](http://docs.unity3d.com/ScriptReference/Vector3-normalized.html)
 [Trigger Colliders](http://docs.unity3d.com/ScriptReference/Collider-isTrigger.html)  
 [SceneManager](http://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.html)  
 [Simple Singleton](http://clearcutgames.net/home/?p=437)  
