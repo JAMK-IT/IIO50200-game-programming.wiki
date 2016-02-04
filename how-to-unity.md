@@ -1,6 +1,7 @@
 # Unity Resources
 ## [Unity Manual](http://docs.unity3d.com/Manual/index.html)
 [Execution Order of Event Functions](http://docs.unity3d.com/Manual/ExecutionOrder.html)  
+[The Definitive .gitignore for Unity](http://kleber-swf.com/the-definitive-gitignore-for-unity-projects/)  
 
 ### Lesson: WallBreaker 
 **Unity Editor**  
