@@ -30,3 +30,12 @@
 [Trigger Colliders](http://docs.unity3d.com/ScriptReference/Collider-isTrigger.html)  
 [SceneManager](http://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.html)  
 [Simple Singleton](http://clearcutgames.net/home/?p=437)  
+  
+### Lesson: Top-Down Shooter
+**Unity Editor**  
+[2D Game Creation (tutorial videos)](https://unity3d.com/learn/tutorials/topics/2d-game-creation)  
+[Animation (tutorial videos)](https://unity3d.com/learn/tutorials/topics/animation)  
+  
+**Scripting**  
+[Object Pooling](http://catlikecoding.com/unity/tutorials/object-pools/)  
+[Object Pooling (tutorial video)](https://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)  
