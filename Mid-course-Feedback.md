@@ -9,4 +9,4 @@
 - Assignments should be announced better and be more clear
 - Keep lectures and project work separated
 - Correct weekly schedule
-- Unreal engine
+- Unreal Engine
