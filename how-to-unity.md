@@ -50,3 +50,8 @@
   
 For pro licences, ask more about them from Paavo Nelimarkka.  
 *Note: There are also other alternative pathfinding assets, both for free and for sale, in Unity Asset Store.*  
+  
+### Random Stuff:
+**Utility script for raycast collision detection**  
+[DetectCollisionDirection.cs](https://www.dropbox.com/s/eq2t8qcflirdbeh/DetectCollisionDirection.cs.rtf?dl=0)  
+Usage of the script described in the beginning of the script file.  
