@@ -39,3 +39,14 @@
 **Scripting**  
 [Object Pooling](http://catlikecoding.com/unity/tutorials/object-pools/)  
 [Object Pooling (tutorial video)](https://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)  
+  
+### Lesson: Navigation
+**Unity Editor**  
+[Navigation and Pathfinding](http://docs.unity3d.com/Manual/Navigation.html)  
+  
+**A* Pathfinding Project**  
+*For pro licences, ask more from Paavo Nelimarkka*  
+[Homepage](http://arongranberg.com/astar/front)  
+[Unity Asset Store](https://www.assetstore.unity3d.com/en/#!/content/1876)  
+  
+There are also other alternative pathfinding assets for free and for sale in Unity Asset Store.  
