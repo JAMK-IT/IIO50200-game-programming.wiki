@@ -53,5 +53,19 @@ For pro licences, ask more about them from Paavo Nelimarkka.
   
 ### Random Stuff:
 **Utility script for raycast collision detection**  
-[DetectCollisionDirection.cs](https://www.dropbox.com/s/124xfbbnzomgogw/DetectCollisionDirection.cs?dl=0)  
-Usage of the script described in the beginning of the script file.  
+[DetectCollisionDirection.cs](https://www.dropbox.com/s/124xfbbnzomgogw/DetectCollisionDirection.cs?dl=0)    
+*Example use for ground check for player:*  
+Follow instructions in the beginning of the script file. Name the game object under Player game object as GroundCheck and put the script inside it.  
+Check collision in another script that is inside Player game object (GroundCheck is child object of Player as defined above) with these instructions:  
+Initialize in Awake() or Start() with:
+```
+groundCheck = transform.FindChild("GroundCheck").GetComponent<DetectCollisionDirection>();
+```
+Check if collision happens with:
+```
+groundCheck.collisionDown;
+```
+This returns true or false depending if ray hits any layer defined in the Unity inspector.  
+  
+Another way, which is a lot more simpler, is to use this method for example:  
+[Ray cast downward for ground collision](http://answers.unity3d.com/questions/373796/ray-cast-downward-for-ground-collision.html)
