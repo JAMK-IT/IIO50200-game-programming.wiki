@@ -47,5 +47,6 @@
 **A* Pathfinding Project**  
 [Homepage](http://arongranberg.com/astar/front)  
 [Unity Asset Store](https://www.assetstore.unity3d.com/en/#!/content/1876)  
-*For pro licences, ask more from Paavo Nelimarkka.*  
-*Note that there are also other alternative pathfinding assets for free and for sale in Unity Asset Store.*  
+  
+For pro licences, ask more about them from Paavo Nelimarkka. 
+*Note: There are also other alternative pathfinding assets, both for free and for sale, in Unity Asset Store.*  
