@@ -54,7 +54,8 @@ For pro licences, ask more about them from Paavo Nelimarkka.
 ### Random Stuff:
 **Utility script for raycast collision detection**  
 [DetectCollisionDirection.cs](https://www.dropbox.com/s/124xfbbnzomgogw/DetectCollisionDirection.cs?dl=0)    
-*Example use for ground check for player:*  
+  
+Example use in ground check for player:_  
 Follow instructions in the beginning of the script file. Name the game object under Player game object as GroundCheck and put the script inside it.  
 Check collision in another script that is inside Player game object (GroundCheck is child object of Player as defined above) with these instructions:  
 Initialize in Awake() or Start() with:
